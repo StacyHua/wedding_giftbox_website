@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>花湧婷與張浩晟</title>
+<meta name="claude:search" content="花湧婷與張浩晟的線上喜帖網站。點開封蠟，紙門與封口依序翻開，喜帖升起，封面婚紗照與燙金姓名依序出現。親友可以看婚紗照、填寫喜餅寄送地址、在留言板貼卡片或寫悄悄話。酒紅燙金配米白壓紋紙，手機與筆電都能用。也可稱為電子喜帖、婚禮網站、喜餅地址表單。">
+<meta property="og:title" content="花湧婷 與 張浩晟">
+<meta property="og:description" content="誠摯邀請您，與我們一起分享喜悅。">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="image" href="img/door-l.webp"><link rel="preload" as="image" href="img/door-r.webp"><link rel="preload" as="image" href="img/seal.webp">
+<link rel="preload" as="font" type="font/woff2" href="fonts/r0.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/l0.woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<style>
+
+:root{color-scheme:light;--iv:#f8ead0;--gold:#dfb873;--ink:#2e1c18;--soft:#6b5148;--red:#9c2a1c;--g:max(5vw,22px);--wine:#511a1c url(img/paper.jpg) 0 0/420px;--wall:#511a1c url(img/paper.jpg) 0 0/420px;--cream:#f2ebdf url(img/cream.jpg) 0 0/420px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:#2f0c0d}
+body{margin:0;background:var(--wine);color:var(--iv);font:17px/2 "Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,.zh{font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:300;margin:0}
+.br{font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:300;line-height:1.5;letter-spacing:.12em;text-indent:.12em;font-size:clamp(28px,3vw,42px);margin:0;background:linear-gradient(105deg,#c99b4e,#f7e4b0 28%,#d2a556 48%,#f9e9bd 68%,#bd8c41);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ink{background:none;color:var(--ink)}
+p{margin:0}a{color:inherit}button{font:inherit;color:inherit}
+.line{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid var(--gold);background:none;color:inherit;text-decoration:none;letter-spacing:.12em;font-size:16px;cursor:pointer;transition:background .3s,color .3s}
+.line:hover{background:var(--gold);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.fr{position:absolute;inset:14px;border:1px solid var(--gold);pointer-events:none}
+.k{position:absolute;width:26px;height:26px;border:1px solid var(--gold);background:var(--kb,var(--wall))}
+.k:nth-child(1){left:-1px;top:-1px;border-width:0 1px 1px 0;border-bottom-right-radius:100%}.k:nth-child(2){right:-1px;top:-1px;border-width:0 0 1px 1px;border-bottom-left-radius:100%}.k:nth-child(3){left:-1px;bottom:-1px;border-width:1px 1px 0 0;border-top-right-radius:100%}.k:nth-child(4){right:-1px;bottom:-1px;border-width:1px 0 0 1px;border-top-left-radius:100%}
+.paper{position:relative;background:var(--cream);color:var(--ink)}
+.e{position:absolute;width:clamp(170px,24vw,330px);height:auto;pointer-events:none}.e1{left:10px;top:10px}.e2{right:10px;bottom:10px;transform:rotate(180deg)}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+@supports(animation-timeline:view()){.up{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 85%}@keyframes up{from{transform:translateY(90px)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script>if(!location.hash)document.documentElement.classList.add('sealed')</script>
+
+<style>
+#env{display:none}
+.sealed body,.opening body{overflow:hidden}
+.sealed #env,.opening #env{display:block;position:fixed;inset:0;z-index:50;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;perspective:2200px;overflow:hidden;color:var(--gold)}
+.door,.flap{position:absolute;transition:transform 1.5s cubic-bezier(.55,.06,.3,1)}
+.door{top:0;height:100%}
+.dl{left:0;width:calc(50% + 1.2svh);transform-origin:0 50%;z-index:2;filter:drop-shadow(10px 0 14px #1405068c)}
+.dr{right:0;width:calc(50% + 17svh);transform-origin:100% 50%;z-index:1}
+.dl>img:first-child{object-position:100% 50%}.dr img{object-position:0 50%}
+.flap{left:-4%;width:108%;height:46%;filter:drop-shadow(0 0 12px #14050699);transition-duration:1.25s}.flap img{object-fit:fill}
+.ft{top:0;transform-origin:50% 0}.fb{bottom:0;transform-origin:50% 100%}
+.door .seal{height:auto;object-fit:contain;position:absolute;right:calc(1.2svh - clamp(62px,9svh,88px));top:50%;width:clamp(124px,18svh,176px);aspect-ratio:1;margin-top:calc(clamp(124px,18svh,176px)/-2);transition:transform .28s;filter:drop-shadow(3px 7px 7px #140506b0)}
+#env:hover .seal{transform:scale(1.03)}
+.say{position:absolute;z-index:3;left:0;right:0;text-align:center;transition:opacity .4s;letter-spacing:.2em}
+.say.a{bottom:calc(50% + clamp(92px,13svh,132px));font-size:clamp(32px,4.8svh,46px)}
+.say.b{top:calc(50% + clamp(92px,13svh,132px));font-size:16px;text-shadow:0 1px 3px #2a0a0b;animation:breathe 2.6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55}}
+.press .seal{transform:scale(.93) rotate(-3deg)!important}
+.opening .say{opacity:0;animation:none}
+.opening .dl{transform:rotateY(-112deg)}.opening .dr{transform:rotateY(112deg);transition-delay:.14s}
+.opening .ft{transform:rotateX(112deg);transition-delay:1.05s}.opening .fb{transform:rotateX(-112deg);transition-delay:1.2s}
+
+.hero{position:relative;height:max(100svh,680px);overflow:hidden;background:var(--wall);transition:transform 1.5s 1.9s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 60px #1a0506}
+.sealed .hero{transform:translateY(3%) scale(.86)}
+.hero{display:grid;height:auto;min-height:max(100svh,620px);grid-template-rows:auto auto;align-content:center;justify-items:center;gap:min(5svh,44px);padding:min(5svh,44px) 20px min(6svh,52px)}
+.shotc{margin:0;height:min(54svh,111vw);min-height:330px;aspect-ratio:2/3;clip-path:inset(-14px);outline:1px solid #dfb87399;outline-offset:9px;order:2;transition:clip-path 2s 1.9s cubic-bezier(.6,0,.2,1),opacity 1.2s 1.9s}
+.shotc img{transition:transform 4.5s 1.9s cubic-bezier(.16,.7,.2,1)}
+.sealed .shotc{clip-path:inset(100% -14px -14px);opacity:0}.sealed .shotc img{transform:scale(1.06)}
+.words{display:grid;justify-items:center;text-align:center;font-size:var(--u);--u:clamp(14.5px,min(4.1vw,2.05svh),21px)}
+.xi{width:3.5em;height:auto;fill:none;stroke:url(#au);stroke-width:7}
+.words h1{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:1.4em;margin:1.3em 0 0;color:#f3d9a6;font:600 1em/1.4 "Xi Name","Xi Song","Noto Serif TC",serif;white-space:nowrap}
+.words h1 small{display:block;font-size:.86em;letter-spacing:.2em;margin:0 -.2em .3em 0}
+.words h1 b{display:block;font-weight:600;font-size:1.75em;letter-spacing:.12em;margin-right:-.12em}
+.words h1 i{font-style:normal;font-size:1.1em;line-height:2.2}
+.rule{width:15em;height:auto;margin:1.1em 0 .8em}
+.words p{color:#f3e0bd;line-height:1.9;letter-spacing:.16em;margin-right:-.16em}.words p span{display:block}
+.words>*{transition:transform 1.5s cubic-bezier(.16,.8,.24,1),opacity 1.6s;transition-delay:calc(3.2s + var(--i)*.35s)}
+.sealed .words>*{transform:translateY(18px);opacity:0}
+@media(min-aspect-ratio:1/1){
+.hero{min-height:max(100svh,480px);grid-template:auto/auto auto;justify-content:center;align-items:center;gap:clamp(56px,10vw,190px);padding:0 4vw}
+.shotc{height:min(84svh,64vw);min-height:0;order:0}
+.sealed .shotc{clip-path:inset(-14px 100% -14px -14px)}
+.words{--u:clamp(15px,min(1.85vw,3.2svh),34px)}
+.xi{width:3.9em}.words h1{margin-top:2em}.rule{margin:1.7em 0 1.2em}
+}
+</style>
+<button id="env" type="button" aria-label="打開喜帖">
+<span class="flap fb"><img src="img/flap-b.webp" alt=""></span><span class="flap ft"><img src="img/flap-t.webp" alt=""></span>
+<span class="door dr"><img src="img/door-r.webp" alt=""></span>
+<span class="door dl"><img src="img/door-l.webp" alt=""><img class="seal" src="img/seal.webp" alt=""></span>
+<span class="say b">打開喜帖</span>
+</button>
+<header class="hero" id="top">
+<figure class="shotc"><img src="img/front.jpg" alt="花湧婷穿紅色旗袍站著，手搭在坐著的張浩晟肩上" fetchpriority="high"></figure>
+<div class="words">
+<svg class="xi" style="--i:0" viewBox="0 0 120 100" role="img" aria-label="囍"><defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="100"><stop stop-color="#f7e2ae"/><stop offset=".5" stop-color="#e2b768"/><stop offset="1" stop-color="#f5dca2"/></linearGradient></defs>
+<path d="M33 2V24M87 2V24M10 11.500H110M17 24.500H49M71 24.500H103M20 35.500H46V48.500H20ZM74 35.500H100V48.500H74ZM26 52V62M40 52V62M80 52V62M94 52V62M2 65.500H118M18 77.500H48V94.500H18ZM72 77.500H102V94.500H72Z"/></svg>
+<h1 style="--i:1"><span><small>新娘</small><b>花湧婷</b></span><i>與</i><span><small>新郎</small><b>張浩晟</b></span></h1>
+<svg class="rule" style="--i:2" viewBox="0 0 270 16" aria-hidden="true"><path d="M4 8 120 6.700V9.300ZM266 8 150 6.700V9.300Z" fill="#dcae62"/><path d="M135 8C131 4 131 1 135 1S139 4 135 8 131 15 135 15 139 12 135 8M135 8C131 4 128 4 128 8S131 12 135 8 142 4 142 8 139 12 135 8" fill="#dcae62"/></svg>
+<p style="--i:3"><span>誠摯邀請您，</span><span>與我們一起分享喜悅。</span></p>
+</div>
+</header>
+
+<style>
+.round{padding:clamp(100px,11vw,160px) var(--g);display:grid;gap:64px;justify-items:center;align-items:center}
+.round p{font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;font-size:clamp(16.5px,1.62vw,23px);line-height:2.5;letter-spacing:.05em;text-align:center}
+@media(max-width:560px){.round p{font-size:min(3.95vw,17px);letter-spacing:0;white-space:nowrap}#msg::placeholder{font-size:min(4vw,16px);letter-spacing:0}}
+@media(min-width:900px){.round{grid-template-columns:minmax(0,520px) auto;gap:6.5vw;justify-content:center}.round .gate{width:100%}.round p{text-align:left}}
+.gate{margin:0;position:relative;width:min(86vw,600px);aspect-ratio:1}.gate img{border-radius:50%;object-position:50% 6%}.gate::after{content:"";position:absolute;inset:-14px;border:1px solid var(--gold);border-radius:50%;box-shadow:0 0 0 7px var(--wine0,#511a1c),0 0 0 8px #dfb87366}
+.slip{margin:0 max(2.6vw,12px);box-shadow:0 20px 50px -20px #1a0506}
+.duo{padding:clamp(130px,13vw,200px) max(4vw,20px);display:grid;gap:48px;justify-items:center;align-items:center}
+.arch{margin:0;position:relative;width:min(78%,430px);aspect-ratio:2/3}
+.arch img{border-radius:999px 999px 0 0}
+.arch::after{content:"";position:absolute;inset:-12px;border:1px solid #b98a42;border-radius:999px 999px 0 0}
+.couplet{display:flex;flex-direction:row-reverse;gap:34px}
+.verse{writing-mode:vertical-rl;font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;font-size:clamp(23px,2.5vw,34px);line-height:1.5;letter-spacing:.22em;white-space:nowrap}
+.verse span{display:block}.verse span+span{padding-top:2em;font-size:.86em}
+@media(min-width:860px){.duo{grid-template-columns:1fr minmax(0,430px) 1fr;gap:4vw}.duo .arch{width:100%;grid-area:1/2}.couplet{display:contents}.v1{grid-area:1/3;justify-self:start}.v2{grid-area:1/1;justify-self:end}}
+</style>
+<section class="round"><figure class="gate"><img src="img/circle.jpg" loading="lazy" alt="花湧婷靠在張浩晟肩上微笑，兩人抱著紅色蘭花"></figure>
+<p>相伴八年，我們決定攜手走向下一段旅程。<br>想把這份喜悅分享給一路陪伴我們的你，<br>快留下你的地址，讓我們把幸福宅配到你家 ♡</p>
+</section>
+<section class="duo paper slip"><img class="e e1" src="img/emb.webp" alt="" loading="lazy"><img class="e e2" src="img/emb.webp" alt="" loading="lazy">
+<figure class="arch"><img src="img/arch.jpg" loading="lazy" alt="兩人並肩站著，手拿紅色蘭花"></figure>
+<div class="couplet"><p class="verse v1"><span>君拉二胡，</span><span>一曲相思連白首。</span></p><p class="verse v2"><span>吾彈琵琶，</span><span>餘生共譜合歡調。</span></p></div>
+</section>
+
+<style>
+.album{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:12px;padding:clamp(80px,9vw,130px) var(--g);max-width:1240px;margin:auto}
+.album button{padding:0;border:0;background:none;cursor:zoom-in;aspect-ratio:2/3;overflow:hidden;position:relative}
+.album button::after{content:"";position:absolute;inset:9px;border:1px solid #f3dca480;pointer-events:none;transition:inset .4s}
+.album button:hover::after{inset:14px}
+.album img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.album button:hover img{transform:scale(1.03)}
+.album .l{grid-column:1/-1;aspect-ratio:3/2}
+@media(min-width:760px){.album{grid-template-columns:repeat(39,minmax(0,1fr));grid-auto-flow:row;column-gap:0;row-gap:16px}.album button{grid-column:span 13;margin:0 8px}.album .l{grid-column:span 27}.album .s{grid-column:span 12;aspect-ratio:auto}}
+dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%;color:var(--iv)}
+#box[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:12px;padding:20px}
+dialog::backdrop{background:#260b0cf2}
+#box img{object-fit:contain}#box div{display:flex;gap:12px}
+@media(max-width:480px){#box .line{padding:0 16px}}
+</style>
+<section class="album" id="album" aria-label="婚紗照">
+<button type="button" class="l" aria-label="放大照片：新娘為新郎戴上戒指"><img src="img/a54.jpg" loading="lazy" style="object-position:50% 50%" alt="新娘為新郎戴上戒指"></button>
+<button type="button" class="s" aria-label="放大照片：兩人手貼著手，看著對方"><img src="img/a61.jpg" loading="lazy" style="object-position:50% 40%" alt="兩人手貼著手，看著對方"></button>
+<button type="button" aria-label="放大照片：新郎輕吻新娘的額頭"><img src="img/a18.jpg" loading="lazy" style="object-position:50% 50%" alt="新郎輕吻新娘的額頭"></button>
+<button type="button" aria-label="放大照片：兩人頭靠著頭，手上戴著婚戒"><img src="img/a45.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人頭靠著頭，手上戴著婚戒"></button>
+<button type="button" aria-label="放大照片：兩人坐在頭紗下"><img src="img/a70.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人坐在頭紗下"></button>
+<button type="button" class="s" aria-label="放大照片：兩人背靠背坐在花下，他拿二胡，她抱琵琶"><img src="img/a108.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人背靠背坐在花下，他拿二胡，她抱琵琶"></button>
+<button type="button" class="l" aria-label="放大照片：兩人靠著牆，側頭看著對方笑"><img src="img/a78.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人靠著牆，側頭看著對方笑"></button>
+<button type="button" aria-label="放大照片：兩人背靠背，他拿二胡，她抱琵琶"><img src="img/a110.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人背靠背，他拿二胡，她抱琵琶"></button>
+<button type="button" aria-label="放大照片：兩人牽手轉圈"><img src="img/a152.jpg" loading="lazy" style="object-position:50% 50%" alt="兩人牽手轉圈"></button>
+<button type="button" aria-label="放大照片：新郎摟著新娘，兩人都笑了"><img src="img/a156.jpg" loading="lazy" style="object-position:50% 50%" alt="新郎摟著新娘，兩人都笑了"></button>
+</section>
+<dialog id="box" aria-label="放大照片"><img id="big" alt=""><div><button class="line" id="prev">上一張</button><button class="line" id="next">下一張</button><button class="line" id="shut">關閉</button></div></dialog>
+
+<style>
+.cake{padding:0 max(3vw,12px) clamp(90px,10vw,150px)}
+.sheet{max-width:900px;margin:auto;box-shadow:0 34px 70px -20px #140405}
+.sheet>img:not(.e){height:auto;aspect-ratio:3/2}
+.sheet .in{position:relative;padding:clamp(110px,15vw,170px) clamp(28px,9vw,100px) clamp(120px,15vw,180px)}
+.sheet .in>:not(.e){position:relative}
+.sheet .br{text-align:center;white-space:nowrap;font-size:clamp(26px,3vw,40px)}.sheet .br+p{text-align:center;margin-top:8px}
+form{display:grid;gap:28px;margin-top:36px}form[hidden]{display:none}
+label{display:grid;gap:2px;align-content:start;font-size:16px;line-height:1.6}
+input,select,textarea{width:100%;min-height:50px;padding:8px 0;border:0;border-bottom:1px solid #8a6c55;border-radius:0;background:transparent;color:var(--ink);font-family:inherit;font-size:19px;line-height:1.6}
+textarea{resize:vertical}::placeholder{color:#806a5d}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--red);box-shadow:0 1px 0 var(--red)}
+[aria-invalid=true]{border-color:var(--red)}
+.err{color:var(--red);font-size:15px;margin-top:6px}.err:empty{display:none}
+.zl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;white-space:nowrap}.zl a{position:relative;font-size:14.5px;color:var(--red);text-underline-offset:4px}.zl a::after{content:"";position:absolute;inset:-10px -6px}
+.hint{font-size:14px;color:var(--soft);margin-top:6px}
+.solid{min-height:58px;border:0;background:var(--red);color:#fff6e4;letter-spacing:.2em;font-size:17px;cursor:pointer;transition:background .3s}
+.solid:hover{background:#861512}
+.done{margin-top:40px;outline:0}.done b{display:block;font:400 28px/1.6 "Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;color:var(--red);letter-spacing:.08em}.done .line{margin-top:24px;border-color:#b98a42}
+@media(min-width:620px){#cakeForm{grid-template-columns:repeat(6,minmax(0,1fr));column-gap:28px}#cakeForm>*{grid-column:1/-1}#cakeForm .h{grid-column:span 3}#cakeForm .t{grid-column:span 2}}
+
+</style>
+<section class="cake" id="cake">
+<div class="sheet paper up">
+<img src="img/cake.jpg" loading="lazy" alt="新人站在白紗簾前，手上各捧著一個紅色小盒">
+<div class="in"><img class="e e1" src="img/emb.webp" alt="" loading="lazy"><img class="e e2" src="img/emb.webp" alt="" loading="lazy"><h2 class="br ink">喜餅收件地址</h2>
+<p>讓我們與親愛的你分享這份喜悅！</p>
+<p class="hint" style="text-align:center">資料僅供寄件使用，請放心填寫。</p>
+<form id="cakeForm" novalidate>
+<label class="h" for="name">收件人姓名<input id="name" autocomplete="name" aria-describedby="name-e"><span class="err" id="name-e" aria-live="polite"></span></label>
+<label class="h" for="tel">電話<input id="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="tel-e"><span class="err" id="tel-e" aria-live="polite"></span></label>
+<label class="t" for="city">縣市<select id="city" aria-describedby="city-e"><option value="">請選擇</option></select><span class="err" id="city-e" aria-live="polite"></span></label>
+<label class="t" for="dist">鄉鎮市區<select id="dist" aria-describedby="dist-e"><option value=""></option></select><span class="err" id="dist-e" aria-live="polite"></span></label>
+<label class="t" for="zip"><span class="zl">郵遞區號<a href="https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=208" target="_blank" rel="noopener">郵遞區號查詢</a></span><input id="zip" inputmode="numeric" maxlength="6" aria-describedby="zip-e zip-h"><span class="err" id="zip-e" aria-live="polite"></span><span class="hint" id="zip-h">請填完整六碼</span></label>
+<label for="addr">地址<input id="addr" autocomplete="street-address" placeholder="路、巷弄、號、樓" aria-describedby="addr-e"><span class="err" id="addr-e" aria-live="polite"></span></label>
+<button class="solid">送出</button>
+</form>
+<div class="done" id="cakeShut" style="text-align:center" hidden><b>喜餅登記已經截止了</b><p>謝謝你的心意，歡迎在下面留句話給我們。</p></div>
+<div class="done" id="cakeDone" tabindex="-1" hidden><b>謝謝你的填寫</b><p>喜餅會在一個月內寄出，請留意包裹。</p><p id="cakeSum" class="hint"></p><button type="button" class="line" id="again">再填一位收件人</button></div>
+</div></div>
+</section>
+
+<style>
+.wall{padding:clamp(130px,14vw,200px) 0 clamp(140px,15vw,220px);text-align:center}.wall>:not(.e){position:relative}.wall .solid{background:#6b423d;color:#fff6e4}.wall .solid:hover{background:#553330}
+.bang{text-indent:.5em}
+.count{margin:2px 0 0;min-height:1.8em;font-size:14px;color:#7d7370}
+.rack{position:relative;width:min(100% - 28px,1100px);margin:clamp(30px,4vw,48px) auto 0;padding:clamp(20px,3.4vw,44px) clamp(12px,3vw,40px);background:#8b756e url(img/board.jpg) 0 0/480px;box-shadow:inset 0 0 0 7px #d9cdbd,inset 0 0 0 8px #6b564f80,inset 0 6px 22px 6px #3b27224d,0 24px 40px -24px #3b2722b3}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:12px 5px;justify-items:center;padding:8px 0}
+.notes button{all:unset;box-sizing:border-box;cursor:pointer;position:relative;width:52px;height:70px;background:var(--b) center/cover;transform:translate(var(--x),var(--y)) rotate(var(--t));box-shadow:0 1px 1px #2b1a1640,2px 7px 9px -4px #2b1a1699;transition:transform .45s cubic-bezier(.3,1.4,.5,1);-webkit-tap-highlight-color:transparent}
+.notes button::before{content:"";position:absolute;left:50%;top:-5px;width:20px;height:9px;margin-left:-10px;background:#e9dfcfb8;transform:rotate(calc(var(--t)*-1.6))}
+.notes button:hover,.notes button:focus-visible{transform:translate(var(--x),var(--y)) rotate(0) scale(1.14);z-index:2}
+.notes button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.notes .new{animation:pin 1s cubic-bezier(.2,.8,.2,1)}
+@keyframes pin{from{transform:translate(0,-60px) rotate(10deg) scale(1.5);opacity:0}}
+@media(min-width:700px){.notes{grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:22px 10px}.notes button{width:84px;height:112px}}
+.desk{padding:56px var(--g) 0}
+.desk form{max-width:420px;margin:0 auto;gap:22px;text-align:left}
+.pad{padding:max(50%,204px) 38px 30px;display:grid;gap:12px;color:#3d2925;background:var(--b) top center/100% auto;background-size:cover;box-shadow:0 1px 2px #2b1a1640,0 20px 34px -18px #3b272299}
+.pad input,.pad textarea{font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;font-size:18px;letter-spacing:.04em;color:#3d2925}
+.pad input{border-color:#5d3c3873}
+.pad textarea{height:144px;border:0;resize:none;padding:0;line-height:36px;box-shadow:none!important;background:repeating-linear-gradient(#0000 0 35px,#5d3c3838 35px 36px) local}
+.pad ::placeholder{color:#5b4640}.pad .err{color:#7a1713}
+.pad .left{justify-self:end;font-size:14px;line-height:1}
+.sw{display:grid;grid-template-columns:repeat(8,1fr);gap:10px 0;justify-items:center;border:0;padding:0;margin:0}
+@media(max-width:480px){.sw{grid-template-columns:repeat(4,1fr)}}
+.sw label{width:48px;height:62px;display:grid;place-items:center;cursor:pointer}
+.sw input,.mode input{position:absolute;opacity:0;width:1px;min-height:1px;height:1px}
+.sw i{width:39px;height:52px;background:var(--b) center/cover;outline:1.5px solid transparent;outline-offset:4px;box-shadow:0 2px 5px #3b272266}
+.sw input:checked+i{outline-color:#6b423d}.sw input:focus-visible+i{outline:3px solid var(--red)}
+.mode{display:grid;grid-template-columns:1fr 1fr;border:1px solid #6b423d;padding:0;margin:0}
+.mode label{cursor:pointer;display:block}
+.mode span{display:block;padding:13px 10px;text-align:center;line-height:1.5}
+.mode b{display:block;font-weight:400;font-size:17px}.mode small{font-size:14px}
+.mode input:checked+span{background:#6b423d;color:#fff}
+.mode input:focus-visible+span{outline:3px solid var(--red)}
+#told{margin-top:18px;outline:0}#told:empty{display:none}
+.sample{font-size:14px;margin-top:16px}
+#read[open]{display:grid;place-content:center;justify-items:center;gap:24px;padding:16px}
+#full{width:min(400px,86vw);min-height:min(533px,114.6vw);max-height:78svh;display:flex;flex-direction:column;background:var(--b) top center/cover;color:#3d2925;padding:min(214px,46vw) 40px 34px;box-shadow:0 34px 80px #000a;font-family:"Xi Song","Noto Serif TC","Songti TC","PMingLiU",serif;animation:lift .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes lift{from{transform:translateY(30px) rotate(-4deg) scale(.6);opacity:0}}
+#full p{flex:1;overflow:auto;font-size:19px;line-height:1.95;letter-spacing:.04em;overflow-wrap:anywhere;white-space:pre-line}
+#full b{display:block;font-weight:400;font-size:17px;text-align:right;margin-top:18px;letter-spacing:.08em}
+#full.hush{justify-content:center;text-align:center;color:#f3e6da;padding-top:52%}#full.hush p{flex:none;overflow:visible;line-height:2.1}
+#read .line{color:#fff}#read .line:hover{color:var(--ink)}
+footer{position:relative;margin-top:clamp(70px,8vw,120px);min-height:min(100svh,1000px);padding:64px 34px 70px;display:grid;align-content:center;justify-items:center;gap:52px;text-align:center;background:radial-gradient(ellipse 75% 65% at 50% 46%,#8a2a2659,#0000 72%)}
+.rim{position:absolute;inset:16px;pointer-events:none}
+.rim::before{content:"";position:absolute;inset:0;border:1px solid var(--gold);-webkit-mask:radial-gradient(circle at 0 0,#0000 26px,#000 26.5px),radial-gradient(circle at 100% 0,#0000 26px,#000 26.5px),radial-gradient(circle at 0 100%,#0000 26px,#000 26.5px),radial-gradient(circle at 100% 100%,#0000 26px,#000 26.5px);-webkit-mask-composite:source-in;mask-composite:intersect}
+.rim .k{background:none}
+.end{margin:0;position:relative;width:min(62vw,300px);aspect-ratio:2/3}
+.end::before{content:"";position:absolute;inset:0;border:1px solid var(--gold);transform:translate(14px,14px)}
+.end img{position:relative;box-shadow:0 26px 50px -22px #160304}
+.bye{position:relative;font-size:clamp(15px,min(1.5vw,2.6svh),24px);display:grid;justify-items:center}
+.bye .xi{width:3.1em}
+.bye .n{margin-top:1.3em;color:#f3d9a6;font:600 1.9em/1.5 "Xi Name","Xi Song","Noto Serif TC",serif;letter-spacing:.14em;text-indent:.14em;white-space:nowrap}.bye .n small{font-size:.6em;margin:0 .8em}
+.bye .rule{margin:1.2em 0 1.1em}
+.bye .t{color:#f3e0bd;font-size:1.4em;letter-spacing:.6em;text-indent:.6em;white-space:nowrap}
+@media(min-aspect-ratio:1/1){footer{min-height:max(100svh,480px);grid-template-columns:auto auto;justify-content:center;align-items:center;gap:clamp(64px,11vw,200px);padding:60px}.rim{inset:24px}.end{width:min(32vw,48svh)}.end::before{transform:translate(20px,20px)}}
+</style>
+<section class="wall paper slip" id="note"><img class="e e1" src="img/emb.webp" alt="" loading="lazy"><img class="e e2" src="img/emb.webp" alt="" loading="lazy">
+<h2 class="br ink bang">留句話給我們吧！</h2>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="rack"><div class="notes" id="notes"></div></div>
+<div class="desk">
+<form id="noteForm" novalidate>
+<div class="pad" id="pad">
+<label for="msg">想說的話<textarea id="msg" maxlength="120" placeholder="可以選擇公開留言或是悄悄話喔" aria-describedby="msg-e left"></textarea><span class="err" id="msg-e" aria-live="polite"></span></label>
+<span class="left" id="left"></span>
+<label for="who">你的名字<input id="who" maxlength="20" aria-describedby="who-e"><span class="err" id="who-e" aria-live="polite"></span></label>
+</div>
+<fieldset class="sw" aria-label="選一個圖示" id="sw"></fieldset>
+<fieldset class="mode" aria-label="誰可以看到">
+<label for="m-open"><input type="radio" name="mode" id="m-open" checked><span><b>公開留言</b><small>大家都看得到</small></span></label>
+<label for="m-whisper"><input type="radio" name="mode" id="m-whisper"><span><b>悄悄話</b><small>只有新娘看得到</small></span></label>
+</fieldset>
+<button class="solid" id="stick">送出留言</button>
+</form>
+<p id="told" tabindex="-1" aria-live="polite"></p>
+<p class="sample" id="sample">上面目前是示意留言，上線前會清空</p>
+</div></section>
+<dialog id="read" aria-label="留言"><div id="full"></div><button type="button" class="line" id="fold">放回去</button></dialog>
+
+
+<footer><div class="rim"><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i></div>
+<figure class="end"><img src="img/end.jpg" loading="lazy" alt="張浩晟與花湧婷頭靠著頭，手拿紅色蘭花"></figure>
+<div class="bye"><svg class="xi" viewBox="0 0 120 100" aria-hidden="true"><path d="M33 2V24M87 2V24M10 11.500H110M17 24.500H49M71 24.500H103M20 35.500H46V48.500H20ZM74 35.500H100V48.500H74ZM26 52V62M40 52V62M80 52V62M94 52V62M2 65.500H118M18 77.500H48V94.500H18ZM72 77.500H102V94.500H72Z"/></svg>
+<p class="n">花湧婷<small>與</small>張浩晟</p>
+<svg class="rule" viewBox="0 0 270 16" aria-hidden="true"><path d="M4 8 120 6.700V9.300ZM266 8 150 6.700V9.300Z" fill="#dcae62"/><path d="M135 8C131 4 131 1 135 1S139 4 135 8 131 15 135 15 139 12 135 8M135 8C131 4 128 4 128 8S131 12 135 8 142 4 142 8 139 12 135 8" fill="#dcae62"/></svg>
+<p class="t">誠摯感謝</p></div></footer>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<script src="config.js"></script>
+<script src="zip.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const opt=(v,t)=>{const o=document.createElement('option');o.value=v;o.textContent=t??v;return o};
+Object.keys(ZIP).forEach(c=>$('city').append(opt(c)));
+$('city').onchange=()=>{$('dist').replaceChildren(opt('',$('city').value?'請選擇':''),...Object.keys(ZIP[$('city').value]||{}).map(d=>opt(d)));};
+const fail=(id,m)=>{$(id+'-e').textContent=m;$(id).setAttribute('aria-invalid',!!m);return !!m};
+['name','tel','city','dist','zip','addr','who','msg'].forEach(i=>$(i).addEventListener('input',()=>fail(i,'')));
+const val=i=>$(i).value.trim();
+const check=r=>{const bad=r.filter(([i,ok,m])=>fail(i,ok?'':m));if(bad[0])$(bad[0][0]).focus();return !bad.length};
+const send=async d=>{if(ENDPOINT){const r=await(await fetch(ENDPOINT,{method:'POST',body:JSON.stringify(d)})).json();if(r.closed){shut();throw 1}if(!r.ok)throw 0}};
+const shut=()=>{$('cakeForm').hidden=true;$('cakeShut').hidden=false};
+
+$('cakeForm').onsubmit=async e=>{e.preventDefault();
+ if(!check([['name',val('name'),'請填收件人姓名'],['tel',/^(\+?\d{9,13})$/.test(val('tel').replace(/[\s\-()#]/g,'')),'請填可以聯絡到你的電話號碼'],['city',val('city'),'請選縣市'],['dist',val('dist'),'請選鄉鎮市區'],['zip',/^\d{5,6}$/.test(val('zip')),/^\d{3}$/.test(val('zip'))?'後面三碼也要填喔':'請填完整六碼'],['addr',val('addr').length>3,'請填完整的路名和門牌']]))return;
+ const b=e.submitter||e.target.querySelector('button');b.disabled=true;
+ try{await send({type:'cake',name:val('name'),tel:val('tel'),zip:val('zip'),city:val('city'),dist:val('dist'),addr:val('addr')});
+  $('cakeSum').textContent=`${val('zip')} ${val('city')}${val('dist')}${val('addr')}，${val('name')} 收。`+(ENDPOINT?'':'（目前是預覽版，資料還沒有真的送出）');
+  e.target.reset();$('city').onchange();e.target.hidden=true;$('cakeDone').hidden=false;$('cakeDone').focus();fall(30);
+ }catch{fail('addr','網路好像斷了，資料還在，請再按一次送出')}
+ b.disabled=false};
+$('again').onclick=()=>{$('cakeDone').hidden=true;$('cakeForm').hidden=false;$('name').focus()};
+
+// 便利貼
+const PAPER=['圓月','梅花','琵琶','二胡','囍','愛心','喜餅','燈籠'],TILT=[-3.4,2.1,-1.2,3.6,-2.4,1,2.8],bg=(i,small)=>`url(img/${small?'s':'n'}${i}.jpg)`,kind=n=>n.w?'w':PAPER[n.paper]?n.paper:0;
+let paper=0,open=0,secret=0;
+$('sw').innerHTML=PAPER.map((n,i)=>`<label style="--b:${bg(i,1)}"><input type="radio" name="paper" id="p-${i}" aria-label="${n}" ${i?'':'checked'}><i></i></label>`).join('');
+const dye=i=>{paper=i;$('pad').style.setProperty('--b',bg(i))};
+PAPER.forEach((_,i)=>$('p-'+i).onchange=()=>dye(i));dye(0);
+const whisper=()=>$('m-whisper').checked,max=()=>whisper()?500:120;
+const left=()=>{const n=$('msg').value.length;$('left').textContent=`${n} / ${max()}`};
+const mode=()=>{$('msg').maxLength=max();$('stick').textContent='送出留言';fail('msg','');left()};
+$('m-open').onchange=$('m-whisper').onchange=mode;$('msg').addEventListener('input',left);mode();
+const count=()=>{$('count').textContent=open+secret?`已經有 ${open+secret} 個人留言`+(secret?`，其中 ${secret} 則是悄悄話`:''):'還沒有人留言，你來寫第一則'};
+const pile=[];
+const post=n=>{pile.unshift({...n,k:open++})};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const show2=n=>{const f=$('full');f.className=n.w?'hush':'';f.style.setProperty('--b',bg(kind(n)));
+ if(n.w)f.replaceChildren(el('p','','這封留言是悄悄話喔><\n只有新娘才能看見'));else{const p=el('p','',n.msg);p.tabIndex=0;f.replaceChildren(p)}$('read').showModal()};
+const lay=fresh=>{const all=[...pile],step=Math.max(2,Math.floor(all.length/(secret+1)));for(let i=0;i<secret;i++)all.splice(Math.min(all.length,2+i*(step+1)),0,{w:1,k:i*5+3});
+ $('notes').replaceChildren(...all.map((n,j)=>{const a=el('button',fresh&&!j?'new':'');a.type='button';a.setAttribute('aria-label',n.w?'一則悄悄話':PAPER[kind(n)]+'圖示的留言');
+  a.style.cssText=`--b:${bg(kind(n),1)};--t:${TILT[n.k%7]}deg;--x:${(n.k*37%7-3)*1.6}px;--y:${(n.k*53%9-4)*1.7}px`;a.onclick=()=>show2(n);return a}))};
+$('fold').onclick=()=>$('read').close();$('read').onclick=e=>{if(e.target===$('read'))$('read').close()};
+const load=async()=>{
+ if(ENDPOINT){$('sample').remove();try{const d=await(await fetch(ENDPOINT)).json();d.notes.forEach(n=>post(n));secret=d.whispers;if(d.open===false)shut()}catch{$('count').textContent='留言暫時讀不到，但還是可以寫';return}}
+ else{const M=['示範留言：新婚快樂，要一直幸福下去。','示範留言：恭喜恭喜！','示範留言：看到照片好感動，祝你們天天開心，日子越過越甜。','示範留言：喜餅收到了，謝謝你還記得我。'];
+ for(let i=0;i<40;i++)post({msg:M[i*7%4],paper:i*5%8});secret=7}
+ lay();count()};
+load();
+$('noteForm').onsubmit=async e=>{e.preventDefault();
+ if(!check([['msg',val('msg')&&val('msg').length<=max(),val('msg')?`公開留言最多 ${max()} 個字`:'寫一句話再送出吧']]))return;
+ const w=whisper(),n={type:'note',who:val('who'),msg:val('msg'),paper,secret:w};$('stick').disabled=true;
+ try{await send(n);if(w){secret++;lay()}else{post(n);lay(true)}count();$('msg').value='';left();
+  $('told').textContent=(w?'悄悄話收好了，只有新娘看得到。':'留言送出了，謝謝你！')+(ENDPOINT?'':'（預覽版，不會真的存下來）');
+  if(!w)document.querySelector('.rack').scrollIntoView({block:'start'});fall(22)}
+ catch{fail('msg','網路好像斷了，字都還在，請再按一次')}
+ $('stick').disabled=false};
+
+// 花瓣
+const cv=$('petals'),cx=cv.getContext('2d');let ps=[],raf=0;
+const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener('resize',size);
+const tick=()=>{cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(p=>p.y<cv.height+20);
+ for(const p of ps){p.y+=p.v;p.a+=p.r;p.x+=Math.sin(p.a)*.9;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.scale(1,.55+.35*Math.sin(p.a*1.7));cx.fillStyle=p.c;cx.beginPath();cx.moveTo(0,-p.s);cx.bezierCurveTo(p.s,-p.s,p.s*.8,p.s*.7,0,p.s);cx.bezierCurveTo(-p.s*.8,p.s*.7,-p.s,-p.s,0,-p.s);cx.fill();cx.restore()}
+ raf=ps.length?requestAnimationFrame(tick):0};
+function fall(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ for(let i=0;i<n;i++)ps.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.8,v:1.2+Math.random()*1.6,a:Math.random()*6,r:.01+Math.random()*.025,s:5+Math.random()*6,c:['#d99a8c','#ecd0c4','#c98578'][i%3]});
+ if(!raf)raf=requestAnimationFrame(tick)}
+
+// 點照片放大
+const box=$('box'),pics=[...document.querySelectorAll('.album button')];let at=0;
+const show=i=>{at=(i+pics.length)%pics.length;const m=pics[at].querySelector('img');$('big').src=m.src;$('big').alt=m.alt};
+pics.forEach((b,i)=>b.onclick=()=>{show(i);box.showModal()});
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
+box.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+
+// 打開喜帖
+const root=document.documentElement,env=$('env'),wait=ms=>new Promise(r=>setTimeout(r,ms));let busy=false;
+if(!root.classList.contains('sealed'))env.hidden=true;else env.focus({preventScroll:true});
+env.onclick=async()=>{if(busy)return;busy=true;env.classList.add('press');await wait(240);env.classList.remove('press');
+ root.classList.add('opening');root.classList.remove('sealed');
+ await wait(3000);root.classList.remove('opening');env.hidden=true;await wait(1600);fall(14);busy=false};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
