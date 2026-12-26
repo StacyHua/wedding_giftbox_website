@@ -77,6 +77,10 @@ p{margin:0}a{color:inherit}button{font:inherit;color:inherit}
 .words p{color:#f3e0bd;line-height:1.9;letter-spacing:.16em;margin-right:-.16em}.words p span{display:block}
 .words>*{transition:transform 1.5s cubic-bezier(.16,.8,.24,1),opacity 1.6s;transition-delay:calc(3.2s + var(--i)*.35s)}
 .sealed .words>*{transform:translateY(18px);opacity:0}
+#down{position:fixed;z-index:20;left:0;right:0;bottom:0;padding:34px 0 max(12px,env(safe-area-inset-bottom));display:grid;justify-items:center;gap:5px;color:#f3d9a6;text-decoration:none;font-size:15px;line-height:1.3;letter-spacing:.3em;text-indent:.3em;background:linear-gradient(#511a1c00,#451416e6 58%);transition:opacity .7s 4.8s}
+#down svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.6;animation:hop 1.7s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(-3px)}50%{transform:translateY(5px)}}
+.sealed #down,#down.off{opacity:0;pointer-events:none}#down.off{transition:opacity .35s;visibility:hidden}
 @media(min-aspect-ratio:1/1){
 .hero{min-height:max(100svh,480px);grid-template:auto/auto auto;justify-content:center;align-items:center;gap:clamp(56px,10vw,190px);padding:0 4vw}
 .shotc{height:min(84svh,64vw);min-height:0;order:0}
@@ -101,6 +105,7 @@ p{margin:0}a{color:inherit}button{font:inherit;color:inherit}
 <p style="--i:3"><span>誠摯邀請您，</span><span>與我們一起分享喜悅。</span></p>
 </div>
 </header>
+<a id="down" href="#story"><span>往下滑</span><svg viewBox="0 0 24 14" aria-hidden="true"><path d="M2 2 12 12 22 2"/></svg></a>
 
 <style>
 .round{padding:clamp(100px,11vw,160px) var(--g);display:grid;gap:64px;justify-items:center;align-items:center}
@@ -118,7 +123,7 @@ p{margin:0}a{color:inherit}button{font:inherit;color:inherit}
 .verse span{display:block}.verse span+span{padding-top:2em;font-size:.86em}
 @media(min-width:860px){.duo{grid-template-columns:1fr minmax(0,430px) 1fr;gap:4vw}.duo .arch{width:100%;grid-area:1/2}.couplet{display:contents}.v1{grid-area:1/3;justify-self:start}.v2{grid-area:1/1;justify-self:end}}
 </style>
-<section class="round"><figure class="gate"><img src="img/circle.jpg" loading="lazy" alt="花湧婷靠在張浩晟肩上微笑，兩人抱著紅色蘭花"></figure>
+<section class="round" id="story"><figure class="gate"><img src="img/circle.jpg" loading="lazy" alt="花湧婷靠在張浩晟肩上微笑，兩人抱著紅色蘭花"></figure>
 <p>相伴八年，我們決定攜手走向下一段旅程。<br>想把這份喜悅分享給一路陪伴我們的你，<br>快留下你的地址，讓我們把幸福宅配到你家 ♡</p>
 </section>
 <section class="duo paper slip"><img class="e e1" src="img/emb.webp" alt="" loading="lazy"><img class="e e2" src="img/emb.webp" alt="" loading="lazy">
@@ -284,7 +289,7 @@ footer{position:relative;margin-top:clamp(70px,8vw,120px);min-height:min(100svh,
 <p class="t">誠摯感謝</p></div></footer>
 <canvas id="petals" aria-hidden="true"></canvas>
 
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script src="zip.js"></script>
 <script>
 {
@@ -364,6 +369,7 @@ box.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show
 
 // 打開喜帖
 const root=document.documentElement,env=$('env'),wait=ms=>new Promise(r=>setTimeout(r,ms));let busy=false;
+const off=()=>$('down').classList.toggle('off',scrollY>30);addEventListener('scroll',off,{passive:true});off();
 if(!root.classList.contains('sealed'))env.hidden=true;else env.focus({preventScroll:true});
 env.onclick=async()=>{if(busy)return;busy=true;env.classList.add('press');await wait(240);env.classList.remove('press');
  root.classList.add('opening');root.classList.remove('sealed');
