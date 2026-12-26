@@ -2,9 +2,9 @@
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
-<title>花湧婷與張浩晟</title>
+<title>喜餅寄送｜湧婷與浩晟</title>
 <meta name="claude:search" content="花湧婷與張浩晟的線上喜帖網站。點開封蠟，紙門與封口依序翻開，喜帖升起，封面婚紗照與燙金姓名依序出現。親友可以看婚紗照、填寫喜餅寄送地址、在留言板貼卡片或寫悄悄話。酒紅燙金配米白壓紋紙，手機與筆電都能用。也可稱為電子喜帖、婚禮網站、喜餅地址表單。">
-<meta property="og:title" content="花湧婷 與 張浩晟">
+<meta property="og:title" content="喜餅寄送｜湧婷與浩晟">
 <meta property="og:description" content="誠摯邀請您，與我們一起分享喜悅。">
 <meta property="og:type" content="website">
 <meta name="robots" content="noindex">
@@ -289,7 +289,7 @@ footer{position:relative;margin-top:clamp(70px,8vw,120px);min-height:min(100svh,
 <p class="t">誠摯感謝</p></div></footer>
 <canvas id="petals" aria-hidden="true"></canvas>
 
-<script src="config.js?v=2"></script>
+<script>const ENDPOINT='https://script.google.com/macros/s/AKfycbxhyDq0K3SCAIvq-5Bw1yFgV_W0dun0SmjaFsW8Bjo9l_l0sShi6TxU6pQP3qZ6Ocx-/exec';</script>
 <script src="zip.js"></script>
 <script>
 {
@@ -324,7 +324,7 @@ const whisper=()=>$('m-whisper').checked,max=()=>whisper()?500:120;
 const left=()=>{const n=$('msg').value.length;$('left').textContent=`${n} / ${max()}`};
 const mode=()=>{$('msg').maxLength=max();$('stick').textContent='送出留言';fail('msg','');left()};
 $('m-open').onchange=$('m-whisper').onchange=mode;$('msg').addEventListener('input',left);mode();
-const count=()=>{$('count').textContent=open+secret?`已經有 ${open+secret} 個人留言`+(secret?`，其中 ${secret} 則是悄悄話`:''):'還沒有人留言，你來寫第一則'};
+const count=()=>{$('count').textContent=open+secret?`已經有 ${open+secret} 個人留言`+(secret?`，其中 ${secret} 則是悄悄話`:''):'由你來寫第一則留言吧！'};
 const pile=[];
 const post=n=>{pile.unshift({...n,k:open++})};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
